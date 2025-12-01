@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>RegularTapper</AssemblyName>
+    <RootNamespace>RegularTapper</RootNamespace>
+    <ApplicationIcon>regular-tapper.ico</ApplicationIcon>
+    <Company>Vernafy Studio</Company>
+    <Authors>Mert Can Aktas</Authors>
+    <Product>Regular Tapper</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="*.png" />
+
+    <Resource Include="regular-tapper.ico" />
+  </ItemGroup>
+
+</Project>
+
+
